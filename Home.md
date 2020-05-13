@@ -1,7 +1,8 @@
 #  🔋 Blockchain + Battery _ Blottery
 
 ##  Introduction
-: after-used electric car battery management System with BlockChain
+: after-used electric car battery management System with BlockChain<br>
+[you can view Blottery's Korean wiki page at here.](https://github.com/pkhssy/Blottery/wiki)
 - - -
 ## Motivation
 Supply of electric vehicles is increasing.
