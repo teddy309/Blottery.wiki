@@ -18,4 +18,17 @@
 2. Construct DB system for stats-based Battery life-cycle management system
 3. Management based on Big data at each life-cycle<br>
  -> Transparency, flow history  management, battery distribution monitoring
-<br>
+<br><br>
+
+# TO-BE: Blottery System
+** detailed Specs&Structure of Blottery's blockchain will be explained at 'about Blockchain' sidebar.
+<br><br>
+
+**Life-Cycle of Electric Car’s after-used battery**<br>
+<img width="700" src="https://user-images.githubusercontent.com/32731032/81848847-b2740a80-9590-11ea-96df-d8c807fe1cb2.PNG"><br>
+<Classification at Inspection State>
+* Extraction: re-using after-used battery recycled at module/cell  level 
+* Recycling: extract useful ingredients from after-used battery and use it for recycled Battery
+* Another way: recycle after-used batteries for making ESS, and other battery usages
+**Process**<br>
+
