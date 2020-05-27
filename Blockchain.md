@@ -1,15 +1,8 @@
-# What is Blottery?
-**Blockchain + Battery**<br>
-**Electric car  after-used battery flow management system**
-* Application to monitoring after-used electric car batteries Circulation
-* Target User: Gov. branch employee + Recycling Center administrators
-* SDLC type: Proto-typing Model 
-* Type: Application (device: mobile, tablet)
-<br><br>
+# What is Blockchain?
+<img width="700" src="https://user-images.githubusercontent.com/32731032/82984604-74b1c000-a02d-11ea-8002-3f83c465e067.png"><br>
 
-# TO-BE: Blottery System
-**Specs of Our Project**<br>
-<img width="700" src="https://user-images.githubusercontent.com/32731032/81847050-04676100-958e-11ea-94bb-127710d44bd7.PNG"><br><br>
+**_'Distributed data storage technology'_ that stores data in blocks and links it in a chain, replicating it to numerous computers at the same time.**
 
-**Process**<br>
-
+* Send transaction history to all users who participate in the transaction without keeping transaction records on a centralized server.
+* For each transaction, all participants in the transaction are not allowed to share information and compare it to falsify or falsify data.
+* Data distribution increases data management costs, time savings, and data security and reliability
