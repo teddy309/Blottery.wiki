@@ -7,6 +7,6 @@
 * 유형 : 스마트폰, 태블릿용 모바일 어플리케이션
 <br><br>
 
-# TO-BE: Blottery System
+# Blottery System
 **Specs of Our Project**<br>
 <img width="700" src="https://user-images.githubusercontent.com/32731032/81847050-04676100-958e-11ea-94bb-127710d44bd7.PNG"><br><br>
