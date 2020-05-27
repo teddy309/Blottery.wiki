@@ -26,7 +26,7 @@
 
 **[Blottery](https://github.com/teddy309/Blottery/wiki/Blottery-%5Bkor%5D)**
 
-**[사용법](https://github.com/teddy309/Blottery/wiki/%EA%B3%BC%EC%A0%95)**
+**[사용법](https://github.com/teddy309/Blottery/wiki/%EC%82%AC%EC%9A%A9%EB%B2%95)**
 
 **[샘플 코드](https://github.com/teddy309/Blottery/wiki/%EC%83%98%ED%94%8C-%EC%BD%94%EB%93%9C)**
 
