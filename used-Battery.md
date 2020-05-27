@@ -1,6 +1,7 @@
 ## Battery Structure
-<img width="600" src="https://user-images.githubusercontent.com/32731032/82982379-09fe8580-a029-11ea-92d6-d07702ac02ec.png">
-
+<img width="600" src="https://user-images.githubusercontent.com/32731032/82982379-09fe8580-a029-11ea-92d6-d07702ac02ec.png"><br>
+**We will manage battery module as a unit**
+<br><br>
 ## Why we need After-Used Battery Management System?
 **Electric Car Distribution**<br>
 * ~2013 1st  Generation Users: 2000+
