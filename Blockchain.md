@@ -1,4 +1,4 @@
-# What is Blockchain?
+## What is Blockchain?
 <img width="700" src="https://user-images.githubusercontent.com/32731032/82984604-74b1c000-a02d-11ea-8002-3f83c465e067.png"><br>
 
 **_'Distributed data storage technology'_ that stores data in blocks and links it in a chain, replicating it to numerous computers at the same time.**
