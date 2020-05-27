@@ -25,7 +25,7 @@
 
 ## TO-BE: Blottery System
 
-**detailed Specs&Structure of Blottery's blockchain will be explained at 'about Blockchain' sidebar.**
+**detailed Specs&Structure of Blottery's blockchain will be explained at 'Blockchain' sidebar.**
 <br><br>
 
 **Life-Cycle of Electric Car’s after-used battery**<br>
