@@ -3,7 +3,8 @@
     > - back end (firebase)  
 
 * Lee Won-Chang (201533662)
-    > - back end (solidity smart contract)  
+    > - back end (solidity smart contract) 
+    > - front end (flutter)
 
 * Kim Seo-yoon (201635805)
     > - front end (flutter)
