@@ -1,4 +1,3 @@
-# Sample code
 ### create the wallet
 ```
 class Wallet {
