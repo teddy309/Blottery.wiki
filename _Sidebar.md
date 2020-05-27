@@ -7,7 +7,7 @@
 * [used Battery](https://github.com/teddy309/Blottery/wiki/used-Battery)
 * [Blockchain](https://github.com/teddy309/Blottery/wiki/Blockchain)
 
-**[Blottery](https://github.com/teddy309/Blottery/wiki)**
+**[Blottery](https://github.com/teddy309/Blottery/wiki/Blottery)**
 
 **[Progress](https://github.com/teddy309/Blottery/wiki/Progress)**
 
