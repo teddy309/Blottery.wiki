@@ -6,3 +6,6 @@
 * Send transaction history to all users who participate in the transaction without keeping transaction records on a centralized server.
 * For each transaction, all participants in the transaction are not allowed to share information and compare it to falsify or falsify data.
 * Data distribution increases data management costs, time savings, and data security and reliability
+
+## Type of Blockchain
+<img width="700" src="https://user-images.githubusercontent.com/32731032/82989202-40da9880-a035-11ea-8697-38b823615ba2.png"><br>
