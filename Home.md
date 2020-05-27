@@ -2,7 +2,6 @@
 
 ##  Introduction
 : after-used electric car battery management System with BlockChain<br>
-[한글로 된 Blottery의 wiki 페이지는 여기서 볼 수 있습니다.](https://github.com/pkhssy/Blottery/wiki)
 - - -
 ## Motivation
 Supply of electric vehicles is increasing.
