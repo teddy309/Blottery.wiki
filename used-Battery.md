@@ -1,7 +1,7 @@
-# Battery Structure
+## Battery Structure
 <img width="600" src="https://user-images.githubusercontent.com/32731032/82982379-09fe8580-a029-11ea-92d6-d07702ac02ec.png">
 
-# Why we need After-Used Battery Management System?
+## Why we need After-Used Battery Management System?
 **Electric Car Distribution**<br>
 * ~2013 1st  Generation Users: 2000+
 * ~2016 2nd Generation Users: 10000+
@@ -13,7 +13,7 @@
 70~80% capacity of after-used battery is still available
 <br><br>
 
-# AS-IS: current Electric Car Battery Management System
+## AS-IS: current Electric Car Battery Management System
 **Electric Car battery Pack Structure**<br>
 **Current Electric Car After-Used Battery Recycling Process**<br>
 **Battery Recycling Tasks**<br>
@@ -23,7 +23,7 @@
  -> Transparency, flow history  management, battery distribution monitoring
 <br><br>
 
-# TO-BE: Blottery System
+## TO-BE: Blottery System
 
 **detailed Specs&Structure of Blottery's blockchain will be explained at 'about Blockchain' sidebar.**
 <br><br>
