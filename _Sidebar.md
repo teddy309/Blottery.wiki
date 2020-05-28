@@ -9,7 +9,7 @@
 
 **[Blottery](https://github.com/teddy309/Blottery/wiki/Blottery)**
 
-**[User Guide](https://github.com/teddy309/Blottery/wiki/User-Guide)**
+**[User Guide](https://github.com/teddy309/Blottery/wiki/User's-Guide)**
 
 **[Sample Code](https://github.com/teddy309/Blottery/wiki/Sample-code)**
 
