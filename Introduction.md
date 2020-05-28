@@ -1,4 +1,4 @@
-#  🔋 Blockchain + Battery = Blottery
+#  🔋 Blottery = Blockchain + Battery
 
 ##  Introduction
 : after-used electric car battery management System with BlockChain<br>
