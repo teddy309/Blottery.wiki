@@ -1,7 +1,15 @@
 #  🔋 Blottery = Blockchain + Battery
 
-##  Introduction
-: after-used electric car battery management System with BlockChain<br>
+## What is Blottery?
+**Electric car  after-used battery flow management system**
+* Application to monitoring after-used electric car batteries Circulation
+* Target User : Gov. branch employee + Recycling Center administrators
+* SDLC type : Proto-typing Model 
+* Type : Application (device: mobile, tablet)<br><br>
+- - -
+## Blottery System
+**Specs of Our Project**<br>
+<img width="700" src="https://user-images.githubusercontent.com/32731032/81847050-04676100-958e-11ea-94bb-127710d44bd7.PNG"><br><br>
 - - -
 ## Motivation
 Supply of electric vehicles is increasing.
@@ -15,13 +23,13 @@ In Korea, however, the disposal process of waste batteries is still insufficient
 - Recycling Center administrators
 - - -
 ## Necessity
-* **irreversibility, reliability** : Need to improve distribution safety when distributing ESS(Energy Storage System) products
-* **anti-fabrication** : Battery test report and product certificate of supplied ESS need to be prevented from forgery and alteration
+* **Irreversibility, Reliability** : Need to improve distribution safety when distributing ESS(Energy Storage System) products
+* **Anti-fabrication** : Battery test report and product certificate of supplied ESS need to be prevented from forgery and alteration
 * **History tracking** : When an accident such as ignition, explosion, or defect of a distributed ESS is issued, accurate tracking of the distribution channels of battery packs and modules that make up the ESS is possible even in a short period of time.
 - - -
 ## Expectation
 #### 1. Economic ripple effect
-- Contribute to reducing the cost of ESS introduction by distributing waste batteries
+- Contributing to reduce the cost of ESS introduction by distributing waste batteries
 - Reuse module sales revenue expected  
 #### 2. Industrial ripple effect
 - Contributing waste batteries to the ESS industry and the recycling battery industry by distributing more economical reuse ESS.
@@ -30,4 +38,4 @@ In Korea, however, the disposal process of waste batteries is still insufficient
 #### 3. Social ripple effect
 - Securing convenience and reliability of public services
 - Establishing a resource circulation system and management plan for electric vehicle battery processing
-- Expected employment effects of about 200 people in the province related to electric vehicle batteries
+- Expecting employment effects of about 200 people in the province related to electric vehicle batteries
