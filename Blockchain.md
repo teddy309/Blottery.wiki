@@ -11,3 +11,5 @@
 - - -
 ## Type of Blockchain
 <img width="700" src="https://user-images.githubusercontent.com/32731032/84288260-e8021880-ab7b-11ea-89c5-aef64e6578dd.png"><br>
+
+* All  can access data 
