@@ -1,4 +1,4 @@
-### create the wallet
+### Create the wallet
 ```
 class Wallet {
   Uint8List _privKey;
@@ -19,7 +19,7 @@ class Wallet {
 }
 ```
 
-### create hash
+### Create hash
 ```
 Uint8List keccak(dynamic a, {int bits: 256}) {
   a = bytes.toBuffer(a);
