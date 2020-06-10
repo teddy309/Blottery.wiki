@@ -19,8 +19,9 @@ In Korea, however, the disposal process of waste batteries is still insufficient
     **The need for distribution management of waste batteries is urgent.**
 - - -
 ## Target
-- Gov.branch employee
-- Recycling Center administrators
+### - Administrators for After-used Battery.<br> 
+- ex) Gov.branch employee, Recycling Center administrators, etc..
+### - Electric Car users
 - - -
 ## Necessity
 * **Irreversibility, Reliability** : Need to improve distribution safety when distributing ESS(Energy Storage System) products
