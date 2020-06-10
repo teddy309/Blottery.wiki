@@ -13,3 +13,4 @@
 <img width="700" src="https://user-images.githubusercontent.com/32731032/84288260-e8021880-ab7b-11ea-89c5-aef64e6578dd.png"><br>
 
 * All participants can suggest data change in public blockchain, but some administrator can manage data change in private blockchain.
+* So, a private blockchain where only a few managers can manage data is useful, rather than a public blockchain where all members can change data from the government's point of view.
