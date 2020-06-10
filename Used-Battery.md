@@ -7,6 +7,10 @@
 * ~2013 1st  Generation Users: 2000+
 * ~2016 2nd Generation Users: 10000+
 <img width="700" src="https://user-images.githubusercontent.com/32731032/81845194-31664480-958b-11ea-846f-69e45ed38b1f.png">
+
+The supply of electric vehicles is increasing. Since 2013 when subsidies first began to be paid, the warranty period (5-7 years, 100,000 km) has ended, resulting in waste batteries for first-generation buyers.
+Therefore, it is time for waste battery treatment facilities.
+However, the disposal process of waste batteries is still insufficient in Korea and the main body of the disposal cost/responsibility is insufficient. (EPR: Not included in the Producer Responsible System)
 <br><br><br>
 
 **Electric Car Battery Capacity Remaining**<br>
