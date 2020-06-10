@@ -4,7 +4,7 @@
 **[Introduction](https://github.com/teddy309/Blottery/wiki/Introduction)**
 
 **Background**
-* [used Battery](https://github.com/teddy309/Blottery/wiki/used-Battery)
+* [Used Battery](https://github.com/teddy309/Blottery/wiki/used-Battery)
 * [Blockchain](https://github.com/teddy309/Blottery/wiki/Blockchain)
 
 **[User Guide](https://github.com/teddy309/Blottery/wiki/User's-Guide)**
