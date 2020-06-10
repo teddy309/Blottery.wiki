@@ -12,8 +12,7 @@
 ## Type of Blockchain
 <img width="700" src="https://user-images.githubusercontent.com/32731032/84288260-e8021880-ab7b-11ea-89c5-aef64e6578dd.png"><br>
 
-* All participants can suggest data change in public blockchain, but some administrator can manage data change in private blockchain.
-* So, a private blockchain where only a few managers can manage data is useful, rather than a public blockchain where all members can change data from the government's point of view.
+* All participants can suggest data change in public blockchain, but some administrator can manage data change in private blockchain. So, a private blockchain where only a few managers can manage data is useful, rather than a public blockchain where all members can change data from the government's point of view.
 * Public blockchains are slow to access data because everyone can change the data, and private blockchains are fast to access data because only a few administrators can change the data.
 * Public blockchains can change data only when at least 51% of the members approve it, and private blockchains can change data in a way that administrators' proof.
 * Public blockchains are used for cryptocurrencies such as Bitcoin and Ethereum, and private blockchains are used for unlisted corporate stock trading records such as Nasdaq Linq.
