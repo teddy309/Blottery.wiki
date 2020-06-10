@@ -7,8 +7,6 @@
 * [used Battery](https://github.com/teddy309/Blottery/wiki/used-Battery)
 * [Blockchain](https://github.com/teddy309/Blottery/wiki/Blockchain)
 
-**[Blottery](https://github.com/teddy309/Blottery/wiki/Blottery)**
-
 **[User Guide](https://github.com/teddy309/Blottery/wiki/User's-Guide)**
 
 **[Sample Code](https://github.com/teddy309/Blottery/wiki/Sample-code)**
@@ -23,8 +21,6 @@
 **Background**
 * [배터리](https://github.com/teddy309/Blottery/wiki/%EB%B0%B0%ED%84%B0%EB%A6%AC)
 * [블록체인](https://github.com/teddy309/Blottery/wiki/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8)
-
-**[Blottery](https://github.com/teddy309/Blottery/wiki/Blottery-%5Bkor%5D)**
 
 **[사용법](https://github.com/teddy309/Blottery/wiki/%EC%82%AC%EC%9A%A9%EB%B2%95)**
 
