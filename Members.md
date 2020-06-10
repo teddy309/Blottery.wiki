@@ -1,6 +1,6 @@
 * Lee Seung-Soo (201533661)
     > - Gachon Univ.
-    > - 
+    > - wlstjd5916@gmail.com
     > - architecture design
     > - back end (firebase)  
 
