@@ -35,9 +35,12 @@ However, the disposal process of waste batteries is still insufficient in Korea 
 
 **Life-Cycle of Electric Car’s after-used battery**<br>
 <img width="700" src="https://user-images.githubusercontent.com/32731032/81848847-b2740a80-9590-11ea-96df-d8c807fe1cb2.PNG"><br>
-<Classification at Inspection State>
+There are a total of three inspection stages (Reuse/Recycling/Secondary Usage).   
+We will manage the battery history by focusing on **Re-use: Extraction** where BID is maintained.
+
+#### [Classification at Inspection State]
 * Extraction: re-using after-used battery recycled at module/cell  level 
 * Recycling: extract useful ingredients from after-used battery and use it for recycled Battery
 * Another way: recycle after-used batteries for making ESS, and other battery usages
-**Process**<br>
+<br>
 
