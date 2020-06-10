@@ -8,4 +8,4 @@
 * Data distribution increases data management costs, time savings, and data security and reliability
 
 ## Type of Blockchain
-<img width="700" src="https://user-images.githubusercontent.com/32731032/82989202-40da9880-a035-11ea-8697-38b823615ba2.png"><br>
+<img width="700" src="https://user-images.githubusercontent.com/32731032/84288260-e8021880-ab7b-11ea-89c5-aef64e6578dd.png"><br>
