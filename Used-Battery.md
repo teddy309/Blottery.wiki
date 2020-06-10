@@ -15,7 +15,7 @@ However, the disposal process of waste batteries is still insufficient in Korea 
 
 **Electric Car Battery Capacity Remaining**<br>
 <img width="400" src="https://user-images.githubusercontent.com/32731032/81846563-3e843300-958d-11ea-80e5-4b8e195e5fe9.png"><br>
-70~80% capacity of after-used battery is still available
+70~80% capacity of after-used battery is still available. This part can be recycled to create economic value.
 <br><br>
 
 ## AS-IS: current Electric Car Battery Management System
