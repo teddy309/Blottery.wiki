@@ -10,7 +10,7 @@ Screenshots
 <img width="300" src="https://user-images.githubusercontent.com/32731032/81842917-ca935c00-9587-11ea-8f15-5589ad4c7853.png" />
 <br><br>
 
-### 2. Main screen/
+### 2. Main screen
 #### 2-1. Recycling Rate Monitoring screen
 - **You can monitor recycling rate in real time**<br>
 Next, You can see the battery recycling rate at main page. <br>
