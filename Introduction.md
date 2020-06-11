@@ -4,7 +4,7 @@
 **Electric car  after-used battery flow management system**
 * Application to monitoring after-used electric car batteries Circulation
 * Target User : Gov. branch employee + Recycling Center administrators
-* SDLC type : Proto-typing Model 
+* SDLC(Synchronous Data Link Control type : Proto-typing Model 
 * Type : Application (device: mobile, tablet)<br><br>
 - - -
 ## Blottery System
