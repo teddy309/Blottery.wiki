@@ -20,7 +20,7 @@ However, the disposal process of waste batteries is still insufficient in Korea 
 70~80% capacity of after-used battery is still available. This part can be recycled to create economic value.
 <br><br>
 
-## AS-IS: current Electric Car Battery Management System
+## AS-IS: Current Electric Car Battery Management System
 **Battery Recycling Tasks**<br>
 1. There is **no normalized after-used Battery management/certificate system** to evaluate value of After-used Battery Pack.
 2. Number of Electric Car is encreasing. So **Battery Pack Management System** based on statistics and Big data at each state of life-cycle is needed for **Transparency, flow history  management, and battery distribution monitoring**.<br>
