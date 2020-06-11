@@ -26,7 +26,7 @@ When you click one of battery slot at main page, you can look at detailed inform
 <img width="300" src="https://user-images.githubusercontent.com/32731032/81842924-cc5d1f80-9587-11ea-88a3-d36562f95576.png">   
 <img width="300" src="https://user-images.githubusercontent.com/32731032/81842936-d121d380-9587-11ea-9fff-930713fd5cfa.png", hspace=15><br>
 <img width="300" src="https://user-images.githubusercontent.com/32731032/81842937-d121d380-9587-11ea-8ab6-0b294cded769.png">  
-<img width="200" src="https://user-images.githubusercontent.com/32731032/81842941-d1ba6a00-9587-11ea-8c44-d5ad99c11d5b.png", hspace=15><br>
+<img width="300" src="https://user-images.githubusercontent.com/32731032/81842941-d1ba6a00-9587-11ea-8c44-d5ad99c11d5b.png", hspace=15><br>
 
 **Lists of batteries sorted by selected criteria**<br><br>
 
