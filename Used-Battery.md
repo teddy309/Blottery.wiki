@@ -19,13 +19,9 @@ However, the disposal process of waste batteries is still insufficient in Korea 
 <br><br>
 
 ## AS-IS: current Electric Car Battery Management System
-**Electric Car battery Pack Structure**<br>
-**Current Electric Car After-Used Battery Recycling Process**<br>
 **Battery Recycling Tasks**<br>
-1. Normalized after-used Battery management/certificate system to evaluate value
-2. Construct DB system for stats-based Battery life-cycle management system
-3. Management based on Big data at each life-cycle<br>
- -> Transparency, flow history  management, battery distribution monitoring
+1. There is **no normalized after-used Battery management/certificate system** to evaluate value of After-used Battery Pack.
+2. Number of Electric Car is encreasing. So **Battery Pack Management System** based on statistics and Big data at each state of life-cycle is needed for **Transparency, flow history  management, and battery distribution monitoring**.<br>
 <br><br>
 
 ## TO-BE: Blottery System
