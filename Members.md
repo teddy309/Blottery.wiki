@@ -1,3 +1,9 @@
+* Kim Seo-yoon (201635805)
+    > - Department of Software, Gachon Univ.
+    > - pkhssyun@gmail.com
+    > - **Front end (flutter)**
+    > - **Connection between front end and back end**
+
 * Lee Seung-Soo (201533661)
     > - Department of Software, Gachon Univ.
     > - wlstjd5916@gmail.com
@@ -10,8 +16,3 @@
     > - **Back end (solidity smart contract)**
     > - **Front end (flutter)**
 
-* Kim Seo-yoon (201635805)
-    > - Department of Software, Gachon Univ.
-    > - pkhssyun@gmail.com
-    > - **Front end (flutter)**
-    > - **Connection between front end and back end**
