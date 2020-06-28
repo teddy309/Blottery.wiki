@@ -1,3 +1,3 @@
-[![Watch the video](https://img.youtube.com/vi/ShY_GaAwXMM/0.jpg)](https://youtu.be/ShY_GaAwXMM)
+[![Watch the video](https://github.com/teddy309/Blottery/blob/master/images/Youtube_Thumbnail.PNG)](https://youtu.be/ShY_GaAwXMM)
 <br>
 **Youtube Link : https://youtu.be/ShY_GaAwXMM**
