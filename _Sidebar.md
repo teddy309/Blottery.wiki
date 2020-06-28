@@ -13,6 +13,7 @@
 
 **[Members](https://github.com/teddy309/Blottery/wiki/Members)**
 
+**[Youtube Link](https://github.com/teddy309/Blottery/wiki/Youtube-Link**
 # 한국어
 **[홈](https://github.com/teddy309/Blottery/wiki/%ED%99%88)**
 
