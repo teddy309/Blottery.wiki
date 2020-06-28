@@ -29,4 +29,4 @@
 
 **[구성원](https://github.com/teddy309/Blottery/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90)**
 
-**[유튜브 링크](https://github.com/teddy309/Blottery/wiki/Youtube-Link)**
+**[유튜브 링크](https://github.com/teddy309/Blottery/wiki/유튜브-링크)**
