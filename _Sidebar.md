@@ -28,3 +28,5 @@
 **[샘플 코드](https://github.com/teddy309/Blottery/wiki/%EC%83%98%ED%94%8C-%EC%BD%94%EB%93%9C)**
 
 **[구성원](https://github.com/teddy309/Blottery/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90)**
+
+**[유튜브 링크](https://github.com/teddy309/Blottery/wiki/Youtube-Link)**
