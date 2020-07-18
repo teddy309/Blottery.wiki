@@ -1,5 +1,5 @@
 ### Create the wallet
-```
+```solidity
 class Wallet {
   Uint8List _privKey;
   Uint8List _pubKey;
@@ -20,7 +20,7 @@ class Wallet {
 ```
 
 ### Create hash
-```
+```solidity
 // Creates Keccak hash of the input
 Uint8List keccak(dynamic a, {int bits: 256}) {
   a = bytes.toBuffer(a);
